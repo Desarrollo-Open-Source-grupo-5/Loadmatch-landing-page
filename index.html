@@ -58,8 +58,8 @@
             <button type="button" class="lang-switch__btn is-active" data-lang="en" aria-pressed="true">EN</button>
             <button type="button" class="lang-switch__btn" data-lang="es" aria-pressed="false">ES</button>
           </div>
-          <a class="btn btn--secondary" href="https://loadmatch-frontend-application.vercel.app/home" data-app-path="/home" data-app-fallback="#final-cta" data-i18n="cta.signIn">Sign in</a>
-          <a class="btn btn--primary" href="https://loadmatch-frontend-application.vercel.app/home" data-app-path="/home" data-app-fallback="#for-companies" data-i18n="cta.shipCargo">I need to ship cargo</a>
+          <a class="btn btn--secondary" href="https://loadmatch-frontend-application.vercel.app/sign-in" data-app-path="/sign-in" data-app-fallback="#final-cta" data-i18n="cta.signIn">Sign in</a>
+          <a class="btn btn--primary" href="https://loadmatch-frontend-application.vercel.app/register/shipper" data-app-path="/register/shipper" data-app-fallback="#for-companies" data-i18n="cta.shipCargo">I need to ship cargo</a>
         </div>
       </nav>
 
@@ -76,8 +76,8 @@
           <h1 class="hero__title" data-i18n="hero.title">Find freight transport for your goods, without owning a fleet</h1>
           <p class="hero__lead" data-i18n="hero.lead">We connect companies with verified carriers across Metropolitan Lima. Publish your request and compare options in minutes.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary btn--lg" href="https://loadmatch-frontend-application.vercel.app/home" data-app-path="/home" data-app-fallback="#for-companies" data-i18n="cta.shipCargo">I need to ship cargo</a>
-            <a class="btn btn--secondary btn--lg" href="https://loadmatch-frontend-application.vercel.app/home" data-app-path="/home" data-app-fallback="#for-carriers" data-i18n="cta.imCarrier">I am a carrier</a>
+            <a class="btn btn--primary btn--lg" href="https://loadmatch-frontend-application.vercel.app/register/shipper" data-app-path="/register/shipper" data-app-fallback="#for-companies" data-i18n="cta.shipCargo">I need to ship cargo</a>
+            <a class="btn btn--secondary btn--lg" href="https://loadmatch-frontend-application.vercel.app/register/carrier" data-app-path="/register/carrier" data-app-fallback="#for-carriers" data-i18n="cta.imCarrier">I am a carrier</a>
           </div>
         </div>
         <figure class="hero__media">
@@ -293,7 +293,7 @@
             <li data-i18n="audience.companies3">Real-time traceability of your shipment</li>
             <li data-i18n="audience.companies4">History and receipts for your accounting</li>
           </ul>
-          <a class="btn btn--primary" href="https://loadmatch-frontend-application.vercel.app/home" data-app-path="/home" data-app-fallback="#for-companies" data-i18n="cta.shipCargo">I need to ship cargo</a>
+          <a class="btn btn--primary" href="https://loadmatch-frontend-application.vercel.app/register/shipper" data-app-path="/register/shipper" data-app-fallback="#for-companies" data-i18n="cta.shipCargo">I need to ship cargo</a>
         </article>
 
         <article class="audience-card" id="for-carriers">
@@ -304,7 +304,7 @@
             <li data-i18n="audience.carriers3">Build reputation through ratings</li>
             <li data-i18n="audience.carriers4">Get paid with a receipt and no hidden middlemen</li>
           </ul>
-          <a class="btn btn--secondary" href="https://loadmatch-frontend-application.vercel.app/home" data-app-path="/home" data-app-fallback="#for-carriers" data-i18n="cta.imCarrier">I am a carrier</a>
+          <a class="btn btn--secondary" href="https://loadmatch-frontend-application.vercel.app/register/carrier" data-app-path="/register/carrier" data-app-fallback="#for-carriers" data-i18n="cta.imCarrier">I am a carrier</a>
         </article>
 
       </div>
@@ -518,35 +518,21 @@
         <div class="video-grid">
           <figure class="video-card">
             <div class="video-card__frame">
-              <div class="video-card__placeholder" role="img" aria-labelledby="video-product-soon">
-                <svg class="video-card__icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
-                  <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="3"/>
-                  <path d="M24 14v10l7 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-                </svg>
-                <p class="video-card__soon" id="video-product-soon" data-i18n="videos.comingSoon">Video coming soon</p>
-              </div>
-              <!-- Replace the placeholder above with this iframe once the video is on YouTube:
-              <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+              <iframe src="https://www.youtube-nocookie.com/embed/SqLulXvf-64"
+                      title="LoadMatch — About the product"
                       data-i18n-attr="title" data-i18n="videos.productTitle"
-                      loading="lazy" allowfullscreen
-                      referrerpolicy="strict-origin-when-cross-origin"></iframe> -->
+                      loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen
+                      referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
             <figcaption class="video-card__caption" data-i18n="videos.productCaption">About the product — the business model and the main features of the platform.</figcaption>
           </figure>
           <figure class="video-card">
             <div class="video-card__frame">
-              <div class="video-card__placeholder" role="img" aria-labelledby="video-team-soon">
-                <svg class="video-card__icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
-                  <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="3"/>
-                  <path d="M24 14v10l7 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-                </svg>
-                <p class="video-card__soon" id="video-team-soon" data-i18n="videos.comingSoon">Video coming soon</p>
-              </div>
-              <!-- Replace the placeholder above with this iframe once the video is on YouTube:
-              <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+              <iframe src="https://www.youtube-nocookie.com/embed/CdHa-KjOC9o"
+                      title="LoadMatch — About the team"
                       data-i18n-attr="title" data-i18n="videos.teamTitle"
-                      loading="lazy" allowfullscreen
-                      referrerpolicy="strict-origin-when-cross-origin"></iframe> -->
+                      loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen
+                      referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
             <figcaption class="video-card__caption" data-i18n="videos.teamCaption">About the team — the people behind LoadMatch and how we work.</figcaption>
           </figure>
@@ -559,8 +545,8 @@
       <div class="container final-cta__inner">
         <h2 class="final-cta__title" data-i18n="finalCta.title">Start today with LoadMatch</h2>
         <div class="final-cta__actions">
-          <a class="btn btn--secondary btn--lg" href="https://loadmatch-frontend-application.vercel.app/home" data-app-path="/home" data-app-fallback="#for-carriers" data-i18n="cta.imCarrier">I am a carrier</a>
-          <a class="btn btn--primary btn--lg" href="https://loadmatch-frontend-application.vercel.app/home" data-app-path="/home" data-app-fallback="#for-companies" data-i18n="cta.shipCargo">I need to ship cargo</a>
+          <a class="btn btn--secondary btn--lg" href="https://loadmatch-frontend-application.vercel.app/register/carrier" data-app-path="/register/carrier" data-app-fallback="#for-carriers" data-i18n="cta.imCarrier">I am a carrier</a>
+          <a class="btn btn--primary btn--lg" href="https://loadmatch-frontend-application.vercel.app/register/shipper" data-app-path="/register/shipper" data-app-fallback="#for-companies" data-i18n="cta.shipCargo">I need to ship cargo</a>
         </div>
       </div>
     </section>

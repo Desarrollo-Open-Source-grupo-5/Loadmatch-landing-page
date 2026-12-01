@@ -4,7 +4,7 @@
  * Single place where the Web Application lives.
  *
  * Every call to action on the landing page takes the visitor to the deployed
- * Web Application. The application's current public entry point is /home.
+ * Web Application at the sign-in or registration path specified by the link.
  *
  *   · While APP_BASE_URL is empty, every call to action falls back to the
  *     matching section of this page (the value of its data-app-fallback
